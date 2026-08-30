@@ -1,3 +1,5 @@
+
+
 # TikDo Telegram BOT
 
 This is BOT Telegram downloader TikTok/Douyin. Download videos without watermark by pasting share link in send message.
@@ -23,7 +25,7 @@ npm install
 
 ## Setting up config file
 
-- Rename .env.example to .env :
+- Copy .env.example to .env :
   `cp .env.example .env`
 
 Fill up all the fields. Meaning of each fields are discussed below:
